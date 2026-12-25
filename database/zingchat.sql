@@ -18,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `empty_chatter`
+-- Database: `zingchat`
 --
 
 -- --------------------------------------------------------
@@ -520,7 +520,7 @@ CREATE TABLE `settings` (
 --
 
 INSERT INTO `settings` (`id`, `app_name`, `setRoomUsersLimit`, `minute_limit_in_creating_story`, `minute_limit_in_audio_post`, `minute_limit_in_choosing_video_for_story`, `minute_limit_in_choosing_video_for_post`, `max_images_can_be_uploaded_in_one_post`, `ad_banner_android`, `ad_interstitial_android`, `ad_banner_iOS`, `ad_interstitial_iOS`, `is_admob_on`, `audio_space_hosts_limit`, `audio_space_listeners_limit`, `audio_space_duration_in_minutes`, `duration_limit_in_reel`, `is_sight_engine_enabled`, `sight_engine_api_user`, `sight_engine_api_secret`, `sight_engine_image_workflow_id`, `sight_engine_video_workflow_id`, `storage_type`, `fetch_post_type`, `support_email`, `is_in_app_purchase_enabled`, `play_store_download_link`, `app_store_download_link`, `uri_scheme`, `is_maintenance_mode`, `maintenance_message`, `is_force_app_update`, `android_app_version`, `ios_app_version`, `created_at`, `updated_at`) VALUES
-(1, 'Chatter.', 11, 2, 1, 1, 1, 4, '', '', '', '', 0, 234, 100, 110, 60, 0, NULL, NULL, NULL, NULL, 0, 1, 'admin@example.com', 0, NULL, NULL, NULL, 0, NULL, 0, NULL, NULL, '2023-03-04 09:43:26', '2025-03-20 04:36:04');
+(1, 'ZingChat', 11, 2, 1, 1, 1, 4, '', '', '', '', 0, 234, 100, 110, 60, 0, NULL, NULL, NULL, NULL, 0, 1, 'admin@example.com', 0, NULL, NULL, NULL, 0, NULL, 0, NULL, NULL, '2023-03-04 09:43:26', '2025-03-20 04:36:04');
 
 -- --------------------------------------------------------
 

@@ -1,7 +1,7 @@
 <?php
 
 return [
-'App_Name' => 'Chatter'
+'App_Name' => 'ZingChat'
 ]
 
 ?>

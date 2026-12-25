@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $setting->app_name ?? 'Chatter' }} - Help &amp; Support</title>
+    <title>{{ $setting->app_name ?? 'ZingChat' }} - Help &amp; Support</title>
     <style>
         * { box-sizing: border-box; }
         body {
@@ -43,7 +43,7 @@
 <body>
     <div class="wrap">
         <h1>Help &amp; Support</h1>
-        <div class="sub">{{ $setting->app_name ?? 'Chatter' }} &mdash; we're here to help.</div>
+        <div class="sub">{{ $setting->app_name ?? 'ZingChat' }} &mdash; we're here to help.</div>
 
         <div class="card contact">
             <div class="contact-label">Contact us</div>
